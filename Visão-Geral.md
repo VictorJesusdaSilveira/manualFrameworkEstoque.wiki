@@ -1,0 +1,1 @@
+O StockManager é um framework escrito em JavaScript, que visa facilitar a criação de sistemas de gerenciamento de estoque, permitindo cadastrar produtos, registrar entradas e saídas, calcular quantidades disponíveis e identificar situações que exigem atenção, como produtos com estoque baixo. O StockManager trabalha com funções simples geradas a partir de campos e botões no HTML. 
