@@ -3,4 +3,4 @@
 [[Arquitetura]]<br>
 [[Instalação e Setup]]<br>
 [[Tutorial Prático]]<br>
-[[Análise Crítica]]<br>
+[[Análise Crítica]]
