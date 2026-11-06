@@ -1,3 +1,2 @@
-O StockManager têm diversas funções que podem ser utilizadas como o programador quiser, como cadastrar ID, categoria, nome, quantidade e preço, após registar o produto o programador possui funções de movimentação onde pode-se adicionar ou retirar quantidades de um produto no estoque, pode consultar a quantia disponível no estoque e possui funções verificadoras de itens com baixa quantidade no estoque, o programa conta com validações para não permitir quantias negativas, nomes repetidos e preços inválidos, além de filtragem por categoria, podendo-se abrir diversos caminhos para a utilização necessária do programador.
 
 [[Voltar | Home]]
