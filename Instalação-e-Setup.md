@@ -9,7 +9,7 @@ Este guia apresenta o processo de instalação e configuração do StockManager.
 
 **Git (opcional):** ferramenta utilizada para clonar o repositório diretamente do GitHub e gerenciar suas versões.
 
-## **Ferramentas recomendadas**
+## **Ferramentas recomendadas:**
 
 **Editor de código:** qualquer editor ou IDE com suporte à edição de arquivos JavaScript e HTML pode ser utilizado. Visual Studio Code, Sublime Text, Notepad++ e WebStorm são exemplos.
 
