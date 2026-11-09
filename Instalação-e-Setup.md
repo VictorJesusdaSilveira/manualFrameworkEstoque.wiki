@@ -3,9 +3,6 @@
 Este guia apresenta o processo de instalação e configuração do StockManager.js, permitindo que desenvolvedores preparem seu ambiente de desenvolvimento e executem o projeto localmente. Aqui estão contemplados os procedimentos de instalação para os sistemas operacionais Windows e Linux.
 
 
-***
-
-
 ## **Ferramentas**
 
 ### **Ferramentas necessárias**
@@ -21,8 +18,6 @@ Este guia apresenta o processo de instalação e configuração do StockManager.
 
 **Observação:** O StockManager.js foi desenvolvido utilizando JavaScript e sua utilização não está vinculada a um editor específico. Também não é necessária a instalação de Node.js ou npm para sua integração básica com arquivos HTML.
 
-
-***
 
 
 ## **Obtendo o projeto**
@@ -53,8 +48,6 @@ Caso não possua o Git instalado, também é possível obter os arquivos manualm
 **6-** Após concluir o procedimento, os arquivos estarão disponíveis localmente.
 
 
-***
-
 
 ## **Abrindo o projeto**
 
@@ -67,8 +60,6 @@ Com os arquivos baixados, abra a pasta do StockManager.js utilizando qualquer ed
 **5-** Localize o arquivo StockManager.js. <br>
 **6-** O arquivo estará disponível para consulta, edição e integração com outros projetos HTML.
 
-
-***
 
 
 ## **Integrando o StockManager.js ao HTML**
@@ -87,8 +78,6 @@ _<script src="js/StockManager.js"></script>_
 
 **Importante:** a integração depende da correspondência entre os IDs e tags utilizados no JavaScript e os elementos existentes no HTML. Portanto, é necessário manter essa estrutura de acordo com o funcionamento esperado pelo StockManager.js.
 
-
-***
 
 
 ## **Executando o projeto**
@@ -120,8 +109,6 @@ Uma alternativa é utilizar a extensão Live Server, disponível para o Visual S
 A utilização do Live Server é opcional e não representa uma dependência do StockManager.js.
 
 
-***
-
 
 ## **Verificando o funcionamento**
 
@@ -135,8 +122,6 @@ Para confirmar que a instalação e a integração foram realizadas corretamente
 **6-** Verifique se existem mensagens de erro relacionadas ao JavaScript ou à identificação dos elementos HTML.
 **7-** Caso as funcionalidades estejam operando conforme esperado e não existam erros que comprometam a execução, a integração foi concluída com sucesso.
 
-
-***
 
 
 ## **Considerações finais**
