@@ -4,14 +4,14 @@ Este guia apresenta o processo de instalação e configuração do StockManager.
 
 
 
-## **Ferramentas necessárias:**
+## **Ferramentas necessárias**
 
 **Navegador atualizado:** necessário para executar e testar a aplicação, com suporte a HTML5, CSS3, JavaScript e DOM. Recomenda-se Google Chrome, Mozilla Firefox ou Microsoft Edge.
 
 **Git (opcional):** ferramenta utilizada para clonar o repositório diretamente do GitHub e gerenciar suas versões.
 
 
-## **Ferramentas recomendadas:**
+## **Ferramentas recomendadas**
 
 **Editor de código:** qualquer editor ou IDE com suporte à edição de arquivos JavaScript e HTML pode ser utilizado. Visual Studio Code, Sublime Text, Notepad++ e WebStorm são exemplos.
 
@@ -19,7 +19,7 @@ Este guia apresenta o processo de instalação e configuração do StockManager.
 
 
 
-## **Obtendo o projeto:**
+## **Obtendo o projeto**
 
 Para começar a utilizar o StockManager.js, é necessário obter os arquivos do projeto por meio do repositório disponibilizado no GitHub.
 
@@ -61,7 +61,7 @@ Com os arquivos baixados, abra a pasta do StockManager.js utilizando qualquer ed
 
 
 
-## **Integrando o StockManager.js ao HTML:**
+## **Integrando o StockManager.js ao HTML**
 
 Para utilizar o StockManager.js em uma página HTML, é necessário vincular o arquivo JavaScript ao documento.
 
@@ -79,7 +79,7 @@ _<script src="js/StockManager.js"></script>_
 
 
 
-## **Executando o projeto:**
+## **Executando o projeto**
 
 Após realizar a integração, basta executar o documento HTML em um navegador.
 
@@ -109,7 +109,7 @@ A utilização do Live Server é opcional e não representa uma dependência do 
 
 
 
-## **Verificando o funcionamento:**
+## **Verificando o funcionamento**
 
 Para confirmar que a instalação e a integração foram realizadas corretamente, siga os procedimentos:
 
@@ -123,7 +123,7 @@ Para confirmar que a instalação e a integração foram realizadas corretamente
 
 
 
-## **Considerações finais:**
+## **Considerações finais**
 
 Após concluir todas as etapas, o StockManager.js estará pronto para ser utilizado em projetos HTML compatíveis.
 
