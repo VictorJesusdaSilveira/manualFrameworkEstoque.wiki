@@ -5,6 +5,14 @@ Este guia apresenta o processo de instalação e configuração do StockManager.
 
 
 
+
+
+
+
+
+
+
+
 ## **Ferramentas necessárias:**
 
 **Navegador atualizado:** necessário para executar e testar a aplicação, com suporte a HTML5, CSS3, JavaScript e DOM. Recomenda-se Google Chrome, Mozilla Firefox ou Microsoft Edge.
