@@ -1,4 +1,4 @@
-# ## Guia de Instalação e Setup
+# **Guia de Instalação e Setup**
 
 Este guia apresenta o processo de instalação e configuração do StockManager.js, permitindo que desenvolvedores preparem seu ambiente de desenvolvimento e executem o projeto localmente. Aqui estão contemplados os procedimentos de instalação para os sistemas operacionais Windows e Linux.
 
