@@ -23,15 +23,15 @@ Este guia apresenta o processo de instalação e configuração do StockManager.
 
 Para começar a utilizar o StockManager.js, é necessário obter os arquivos do projeto por meio do repositório disponibilizado no GitHub.
 
-### Existem duas maneiras de realizar esse procedimento:
+Existem duas maneiras de realizar esse procedimento:
 
 ### Clonando o repositório pelo Git
-**1-** Acesse o repositório do StockManager.js no GitHub.
-**2-** Clique no botão Code.
-**3-** Copie o endereço HTTPS do repositório.
-**4-** Abra o terminal do computador.
-**5-** Navegue até a pasta onde deseja armazenar o projeto.
-**6-** Execute o seguinte comando:
+**1-** Acesse o repositório do StockManager.js no GitHub. <br>
+**2-** Clique no botão Code. <br>
+**3-** Copie o endereço HTTPS do repositório. <br>
+**4-** Abra o terminal do computador. <br>
+**5-** Navegue até a pasta onde deseja armazenar o projeto. <br>
+**6-** Execute o seguinte comando: <br>
 
 _git clone https://github.com/VictorJesusdaSilveira/StockManager.git_
 
@@ -39,11 +39,11 @@ _git clone https://github.com/VictorJesusdaSilveira/StockManager.git_
 Caso não possua o Git instalado, também é possível obter os arquivos manualmente:
 
 ### Baixando diretamente pelo GitHub
-**1-** Acesse o repositório do StockManager.js.
-**2-** Clique no botão Code.
-**3-** Selecione a opção Download ZIP.
-**4-** Aguarde o download.
-**5-** Extraia o conteúdo do arquivo ZIP para uma pasta de sua preferência.
+**1-** Acesse o repositório do StockManager.js. <br>
+**2-** Clique no botão Code. <br>
+**3-** Selecione a opção Download ZIP. <br>
+**4-** Aguarde o download. <br>
+**5-** Extraia o conteúdo do arquivo ZIP para uma pasta de sua preferência. <br>
 **6-** Após concluir o procedimento, os arquivos estarão disponíveis localmente.
 
 
@@ -52,11 +52,11 @@ Caso não possua o Git instalado, também é possível obter os arquivos manualm
 
 Com os arquivos baixados, abra a pasta do StockManager.js utilizando qualquer editor de código de sua preferência.
 
-**1-** Localize a pasta onde os arquivos foram salvos.
-**2-** Abra o editor de código instalado no computador.
-**3-** Utilize a opção de abrir pasta ou diretório.
-**4-** Selecione a pasta do projeto.
-**5-** Localize o arquivo StockManager.js.
+**1-** Localize a pasta onde os arquivos foram salvos. <br>
+**2-** Abra o editor de código instalado no computador. <br>
+**3-** Utilize a opção de abrir pasta ou diretório. <br>
+**4-** Selecione a pasta do projeto. <br>
+**5-** Localize o arquivo StockManager.js. <br>
 **6-** O arquivo estará disponível para consulta, edição e integração com outros projetos HTML.
 
 
