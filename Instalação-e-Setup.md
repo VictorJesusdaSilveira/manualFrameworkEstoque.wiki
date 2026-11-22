@@ -93,4 +93,4 @@ Por utilizar JavaScript e recursos nativos do Node.js, o framework não depende 
 
 O desenvolvedor poderá utilizar o editor de sua preferência para consultar os arquivos e integrar o framework às suas aplicações, respeitando a estrutura necessária para seu funcionamento.
 
-[[Voltar]]
+[[Voltar | Home]]
