@@ -163,3 +163,5 @@ Parabéns! Você executou seu primeiro projeto utilizando o StockManager.js.
 Com poucas linhas de código, foi possível cadastrar um produto, consultar suas informações, movimentar o estoque e verificar a necessidade de reposição.
 
 Além disso, todas as alterações realizadas são armazenadas automaticamente no arquivo `products.json`, permitindo que os dados permaneçam disponíveis mesmo após o encerramento do programa.
+
+[[Voltar | Home]]
