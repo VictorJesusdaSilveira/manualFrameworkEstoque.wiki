@@ -297,3 +297,5 @@ Esses métodos são utilizados pelo próprio framework durante sua execução e 
 **Observação:** os métodos internos são utilizados pelo próprio StockManager. Embora estejam presentes na implementação atual, não fazem parte da interface de utilização comum do framework.
 
 Com essa referência, o desenvolvedor possui uma visão completa das funcionalidades disponibilizadas pelo StockManager.js e pode consultar os métodos necessários durante o desenvolvimento de suas aplicações.
+
+[[Voltar | Home]]
