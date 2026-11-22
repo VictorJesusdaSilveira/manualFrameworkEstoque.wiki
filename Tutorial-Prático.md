@@ -1,27 +1,79 @@
-# **5 - Referência da API — Métodos do StockManager**
+# **Tutorial Prático**
 
-Esta seção apresenta os métodos disponibilizados pelo StockManager.js, explicando suas funcionalidades, parâmetros e retornos. O objetivo é permitir que o desenvolvedor consulte os recursos do framework e identifique quais métodos utilizar de acordo com as necessidades de sua aplicação.
+Nesta etapa, vamos desenvolver um pequeno exemplo utilizando o StockManager.js. O objetivo é demonstrar como importar o framework, cadastrar um produto e realizar operações básicas de gerenciamento de estoque.
 
-Os métodos estão divididos em duas categorias: métodos públicos, que podem ser utilizados diretamente pelo desenvolvedor, e métodos internos, responsáveis pelo funcionamento do framework.
+Ao final, será possível executar o código e visualizar os resultados diretamente no terminal.
 
-## **5.1 - Métodos Públicos**
+## **Preparando o projeto**
 
-### **1. addProduct(product)**
+Antes de começar, certifique-se de que o Node.js está instalado e que os arquivos do StockManager.js estão disponíveis.
 
-**Descrição:** realiza o cadastro de um novo produto no estoque, verificando se todas as informações fornecidas são válidas e se o ID ainda não está sendo utilizado.
+Na pasta do projeto, crie um arquivo chamado `example.js`. A estrutura ficará assim:
 
-**Parâmetro:**
-- `product`: objeto contendo as informações do produto:
-  - `id`: identificador único e inteiro positivo.
-  - `name`: nome do produto, com mais de 3 caracteres.
-  - `category`: categoria do produto.
-  - `price`: preço numérico positivo.
-  - `quantity`: quantidade inicial, representada por um inteiro não negativo.
-  - `minQuantity`: quantidade mínima de estoque, representada por um inteiro não negativo.
+```text
+StockManager/
+├── StockManager.js
+├── example.js
+└── products.json
+```
 
-**Retorno:** objeto do produto cadastrado.
+O arquivo `products.json` será criado automaticamente pelo framework quando necessário.
 
-**Exemplo:**
+## **Escrevendo o código**
+
+Dentro do arquivo `example.js`, adicione o seguinte código:
+
+```javascript
+// 1. Importa o framework.
+const StockManager = require("./StockManager");
+
+// 2. Cria uma instância do StockManager.
+const estoque = new StockManager();
+
+// 3. Cadastra um produto.
+estoque.addProduct({
+    id: 1,
+    name: "Teclado Mecânico",
+    category: "Periféricos",
+    price: 150,
+    quantity: 5,
+    minQuantity: 3
+});
+
+// 4. Consulta e exibe o produto cadastrado.
+console.log("Produto cadastrado:");
+console.log(estoque.getProduct(1));
+
+// 5. Adiciona unidades ao estoque.
+estoque.addStock(1, 5);
+
+// 6. Consulta a quantidade atual.
+console.log("Estoque atual:", estoque.getStock(1));
+
+// 7. Verifica os produtos com estoque baixo.
+console.log("Produtos com estoque baixo:");
+console.log(estoque.getLowStock());
+```
+
+## **Entendendo o código**
+
+**1. Importação do framework**
+
+```javascript
+const StockManager = require("./StockManager");
+```
+
+Essa linha importa a classe StockManager.js para que suas funcionalidades possam ser utilizadas no projeto.
+
+**2. Criação de uma instância**
+
+```javascript
+const estoque = new StockManager();
+```
+
+Cria um objeto chamado `estoque`, que permite acessar os métodos disponibilizados pelo framework.
+
+**3. Cadastro de produto**
 
 ```javascript
 estoque.addProduct({
@@ -29,273 +81,85 @@ estoque.addProduct({
     name: "Teclado Mecânico",
     category: "Periféricos",
     price: 150,
-    quantity: 10,
+    quantity: 5,
     minQuantity: 3
 });
 ```
 
-### **2. getProduct(id)**
+O método `addProduct()` cadastra um novo produto. As informações são enviadas como um objeto JavaScript, e o framework realiza as validações antes de armazená-las.
 
-**Descrição:** procura e retorna um produto específico utilizando seu ID.
-
-**Parâmetro:**
-- `id`: identificador do produto.
-
-**Retorno:** objeto do produto encontrado ou `null`, caso não exista.
-
-**Exemplo:**
+**4. Consulta de produto**
 
 ```javascript
-const produto = estoque.getProduct(1);
-console.log(produto);
+estoque.getProduct(1);
 ```
 
-### **3. getAllProducts()**
+O método `getProduct()` procura um produto pelo ID informado. Nesse exemplo, estamos buscando o produto de ID 1.
 
-**Descrição:** retorna todos os produtos cadastrados no estoque.
-
-**Parâmetros:** nenhum.
-
-**Retorno:** array contendo todos os produtos.
-
-**Exemplo:**
+**5. Entrada de estoque**
 
 ```javascript
-const produtos = estoque.getAllProducts();
-console.log(produtos);
+estoque.addStock(1, 5);
 ```
 
-### **4. updateProduct(id, updates)**
+O método `addStock()` adiciona cinco unidades ao produto de ID 1.
 
-**Descrição:** atualiza uma ou mais informações de um produto existente. Os campos não informados permanecem inalterados. O ID não pode ser modificado.
-
-**Parâmetros:**
-- `id`: identificador do produto que será atualizado.
-- `updates`: objeto contendo os campos que deverão ser modificados. Pode receber `name`, `category`, `price`, `quantity` e `minQuantity`.
-
-**Retorno:** objeto do produto atualizado.
-
-**Exemplo:**
+**6. Consulta de quantidade**
 
 ```javascript
-estoque.updateProduct(1, {
-    price: 180,
-    minQuantity: 5
-});
+estoque.getStock(1);
 ```
 
-### **5. deleteProduct(id)**
+Retorna a quantidade disponível do produto. Como inicialmente havia cinco unidades e adicionamos mais cinco, o resultado será 10.
 
-**Descrição:** remove um produto do estoque utilizando seu ID. A operação também registra a exclusão no histórico de movimentações.
-
-**Parâmetro:**
-- `id`: identificador do produto que será excluído.
-
-**Retorno:** `true` quando a exclusão é realizada ou `false` quando o produto não é encontrado.
-
-**Exemplo:**
+**7. Verificação de estoque baixo**
 
 ```javascript
-estoque.deleteProduct(1);
+estoque.getLowStock();
 ```
 
-### **6. addStock(id, quantity)**
+Retorna todos os produtos cuja quantidade disponível seja igual ou inferior à quantidade mínima estabelecida.
 
-**Descrição:** adiciona unidades ao estoque de um produto. A quantidade informada deve ser um inteiro positivo. A operação é registrada no histórico.
+## **Executando o projeto**
 
-**Parâmetros:**
-- `id`: identificador do produto.
-- `quantity`: quantidade de unidades que será adicionada.
+Após salvar o arquivo `example.js`, abra o terminal na pasta do projeto e execute:
 
-**Retorno:** objeto do produto com a quantidade atualizada.
-
-**Exemplo:**
-
-```javascript
-estoque.addStock(1, 10);
+```bash
+node example.js
 ```
 
-### **7. removeStock(id, quantity)**
+Se tudo estiver funcionando corretamente, o terminal apresentará informações semelhantes às seguintes:
 
-**Descrição:** remove unidades do estoque de um produto. O método verifica se existe quantidade suficiente para realizar a operação e registra a saída no histórico.
+```text
+Produto cadastrado:
+{
+  id: 1,
+  name: 'Teclado Mecânico',
+  category: 'Periféricos',
+  price: 150,
+  quantity: 5,
+  minQuantity: 3
+}
 
-**Parâmetros:**
-- `id`: identificador do produto.
-- `quantity`: quantidade de unidades que será retirada.
+Estoque atual: 10
 
-**Retorno:** objeto do produto com a quantidade atualizada.
-
-**Exemplo:**
-
-```javascript
-estoque.removeStock(1, 3);
+Produtos com estoque baixo:
+[]
 ```
 
-### **8. getStock(id)**
+O resultado `[]` indica que nenhum produto está com estoque igual ou abaixo de sua quantidade mínima.
 
-**Descrição:** consulta a quantidade atual disponível de determinado produto.
+## **Dicas para evitar erros**
 
-**Parâmetro:**
-- `id`: identificador do produto.
+- **Erro "Cannot find module './StockManager'":** verifique se o arquivo `StockManager.js` está na mesma pasta que o `example.js` e se o nome foi escrito corretamente.
+- **Erro "require is not defined":** verifique se o projeto não está configurado como ES Modules por meio de `"type": "module"` no `package.json`. O código atual utiliza CommonJS.
+- **Erro de validação:** confira se o produto possui todos os campos obrigatórios e se os valores respeitam as regras do framework. Por exemplo, o ID deve ser um inteiro positivo e o preço deve ser maior que zero.
+- **Erro "node não é reconhecido":** verifique se o Node.js foi instalado corretamente e se está disponível no PATH do sistema.
 
-**Retorno:** número inteiro correspondente à quantidade disponível.
+## **Resultado final**
 
-**Exemplo:**
+Parabéns! Você executou seu primeiro projeto utilizando o StockManager.js.
 
-```javascript
-const quantidade = estoque.getStock(1);
-console.log(quantidade);
-```
+Com poucas linhas de código, foi possível cadastrar um produto, consultar suas informações, movimentar o estoque e verificar a necessidade de reposição.
 
-### **9. getLowStock()**
-
-**Descrição:** identifica todos os produtos cuja quantidade disponível seja igual ou inferior à quantidade mínima estabelecida.
-
-**Parâmetros:** nenhum.
-
-**Retorno:** array contendo todos os produtos que atendem à condição.
-
-**Exemplo:**
-
-```javascript
-const produtosBaixoEstoque = estoque.getLowStock();
-console.log(produtosBaixoEstoque);
-```
-
-### **10. getOutOfStock()**
-
-**Descrição:** identifica todos os produtos que estão completamente sem unidades disponíveis no estoque.
-
-**Parâmetros:** nenhum.
-
-**Retorno:** array contendo os produtos cuja quantidade seja igual a zero.
-
-**Exemplo:**
-
-```javascript
-const produtosEsgotados = estoque.getOutOfStock();
-console.log(produtosEsgotados);
-```
-
-### **11. filterByCategory(category)**
-
-**Descrição:** filtra os produtos cadastrados de acordo com a categoria informada. A comparação não diferencia letras maiúsculas e minúsculas.
-
-**Parâmetro:**
-- `category`: nome da categoria desejada.
-
-**Retorno:** array contendo os produtos pertencentes à categoria informada.
-
-**Exemplo:**
-
-```javascript
-const perifericos = estoque.filterByCategory("Periféricos");
-console.log(perifericos);
-```
-
-### **12. getMovementHistory(productId)**
-
-**Descrição:** consulta o histórico de movimentações do estoque. Pode retornar todas as movimentações registradas ou somente aquelas relacionadas a um produto específico.
-
-**Parâmetro:**
-- `productId` (opcional): identificador do produto cujas movimentações serão consultadas.
-
-**Retorno:** array contendo os registros de movimentação.
-
-Cada registro apresenta:
-- `productId`: ID do produto.
-- `productName`: nome do produto no momento da movimentação.
-- `type`: tipo de movimentação (`CADASTRO`, `EXCLUSAO`, `ENTRADA` ou `SAIDA`).
-- `quantity`: quantidade envolvida na operação.
-- `previousQuantity`: quantidade anterior.
-- `currentQuantity`: quantidade após a operação.
-- `date`: data e horário da movimentação.
-
-**Exemplos:**
-
-Consultar todo o histórico:
-
-```javascript
-const historico = estoque.getMovementHistory();
-console.log(historico);
-```
-
-Consultar o histórico de um produto específico:
-
-```javascript
-const historicoProduto = estoque.getMovementHistory(1);
-console.log(historicoProduto);
-```
-
-## **5.2 - Métodos Internos**
-
-Além dos métodos disponíveis para utilização direta, o StockManager possui funções internas responsáveis pelo armazenamento, validação e registro das operações.
-
-Esses métodos são utilizados pelo próprio framework durante sua execução e não precisam ser chamados diretamente pelo desenvolvedor.
-
-### **13. readData()**
-
-**Descrição:** realiza a leitura do arquivo JSON utilizado pelo framework, recuperando os produtos cadastrados e o histórico de movimentações.
-
-**Parâmetros:** nenhum.
-
-**Retorno:** objeto contendo os arrays `products` e `movements`.
-
-### **14. saveData(data)**
-
-**Descrição:** salva as informações atualizadas no arquivo JSON, garantindo a persistência dos produtos e do histórico de movimentações.
-
-**Parâmetro:**
-- `data`: objeto contendo os dados que serão armazenados.
-
-**Retorno:** não possui retorno específico.
-
-### **15. validateProduct(product)**
-
-**Descrição:** verifica se as informações de um produto atendem às regras de validação estabelecidas pelo framework, impedindo o cadastro ou a atualização de informações inválidas.
-
-**Parâmetro:**
-- `product`: objeto contendo os dados do produto que será validado.
-
-**Retorno:** não possui retorno específico. Caso alguma informação seja inválida, lança um erro com a descrição do problema.
-
-### **16. registerMovement(data, product, type, quantity, previous, current)**
-
-**Descrição:** registra uma movimentação no histórico do estoque, armazenando informações sobre o produto, o tipo de operação, a quantidade movimentada e os valores anteriores e posteriores à operação.
-
-**Parâmetros:**
-- `data`: conjunto de dados que contém o histórico.
-- `product`: produto relacionado à movimentação.
-- `type`: tipo da operação realizada.
-- `quantity`: quantidade envolvida.
-- `previous`: quantidade disponível antes da operação.
-- `current`: quantidade disponível após a operação.
-
-**Retorno:** não possui retorno específico. O registro é adicionado ao array de movimentações.
-
-## **5.3 - Resumo dos Métodos**
-
-| Método | Finalidade |
-|---|---|
-| `addProduct()` | Cadastrar produtos |
-| `getProduct()` | Consultar um produto |
-| `getAllProducts()` | Listar todos os produtos |
-| `updateProduct()` | Atualizar informações |
-| `deleteProduct()` | Excluir produtos |
-| `addStock()` | Adicionar unidades |
-| `removeStock()` | Retirar unidades |
-| `getStock()` | Consultar quantidade |
-| `getLowStock()` | Identificar estoque baixo |
-| `getOutOfStock()` | Identificar produtos esgotados |
-| `filterByCategory()` | Filtrar por categoria |
-| `getMovementHistory()` | Consultar movimentações |
-| `readData()` | Ler os dados armazenados |
-| `saveData()` | Salvar os dados |
-| `validateProduct()` | Validar informações |
-| `registerMovement()` | Registrar movimentações |
-
-**Observação:** os métodos internos são utilizados pelo próprio StockManager. Embora estejam presentes na implementação atual, não fazem parte da interface de utilização comum do framework.
-
-Com essa referência, o desenvolvedor possui uma visão completa das funcionalidades disponibilizadas pelo StockManager.js e pode consultar os métodos necessários durante o desenvolvimento de suas aplicações.
-
-[[Voltar | Home]]
+Além disso, todas as alterações realizadas são armazenadas automaticamente no arquivo `products.json`, permitindo que os dados permaneçam disponíveis mesmo após o encerramento do programa.
