@@ -298,4 +298,4 @@ Esses métodos são utilizados pelo próprio framework durante sua execução e 
 
 Com essa referência, o desenvolvedor possui uma visão completa das funcionalidades disponibilizadas pelo StockManager.js e pode consultar os métodos necessários durante o desenvolvimento de suas aplicações.
 
-[[voltar]]
+[[Voltar | Home]]
