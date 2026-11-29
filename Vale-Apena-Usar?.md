@@ -1,5 +1,5 @@
 Considerações e avaliação: vale a pena utilizar o StockManager.js?<br>
-Após analisar o código do StockManager.js, considero que o framework é uma boa opção para projetos pequenos e médios que precisam de um sistema básico de gerenciamento de estoque. Ele oferece funcionalidades importantes, como cadastro, consulta, atualização e exclusão de produtos, controle de entradas e saídas, identificação de produtos com estoque baixo ou zerado e registro do histórico de movimentações.<br><br>
+Após analisarmos o código do StockManager.js, consideramos que o framework é uma boa opção para projetos pequenos e médios que precisam de um sistema básico de gerenciamento de estoque. Ele oferece funcionalidades importantes, como cadastro, consulta, atualização e exclusão de produtos, controle de entradas e saídas, identificação de produtos com estoque baixo ou zerado e registro do histórico de movimentações.<br><br>
 Pontos positivos<br>
     • Praticidade: o framework já possui métodos prontos para as principais operações de gerenciamento de estoque, evitando que o desenvolvedor precise criar toda essa lógica do zero.<br>
     • Facilidade de entendimento e utilização: o código é organizado em uma classe, com métodos separados para cada função, facilitando sua compreensão e utilização.<br>
